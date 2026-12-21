@@ -24,6 +24,9 @@ This project uses Machine Learning to identify potentially fraudulent URLs, SMS 
 - `models/` - Trained machine learning models
 - `training/` - Model training scripts
 - `requirements.txt` - Required Python libraries
+<img width="1562" height="670" alt="Screenshot 2026-12-21 175430" src="https://github.com/user-attachments/assets/2ff32df9-0a42-4562-bdc4-a0d0b5eb1983" />
+<img width="1562" height="670" alt="image" src="https://github.com/user-attachments/assets/f86fa56f-513b-4df7-91fb-1b2a36ae701b" />
+
 
 ## How to Run
 
