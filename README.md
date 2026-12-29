@@ -19,7 +19,7 @@ This project uses Machine Learning to identify potentially fraudulent URLs, SMS 
 - Joblib
 
 ## Project Structure
-- `app_updated.py` - Main Streamlit application
+- `app_v5.py` - Main Streamlit application
 - `data/` - Dataset files
 - `models/` - Trained machine learning models
 - `training/` - Model training scripts
@@ -30,27 +30,30 @@ This project uses Machine Learning to identify potentially fraudulent URLs, SMS 
 1. Home Page
 
 The Home Page displays the main dashboard of the AI-Based Phishing Fraud Detection System.
-<img width="1907" height="966" alt="image" src="https://github.com/user-attachments/assets/1e1299de-33d1-4c24-82c7-b6bef307778f" />
+<img width="1892" height="847" alt="Screenshot 2026-12-27 120230" src="https://github.com/user-attachments/assets/790e31c2-58d1-471f-a139-0508e5b1e2f4" />
+
+<img width="1895" height="907" alt="Screenshot 2026-12-27 120251" src="https://github.com/user-attachments/assets/4bf8fc8a-df10-4104-8d88-0cc435023aa6" />
+
 
 2. URL Scanner
 
 This module checks URLs and predicts whether they are potentially phishing or legitimate.
-<img width="1908" height="972" alt="Screenshot 2026-12-21 175134" src="https://github.com/user-attachments/assets/941449ea-3559-49ea-8c96-309e40c99336" />
+<img width="1462" height="832" alt="Screenshot 2026-12-27 120608" src="https://github.com/user-attachments/assets/f23eaa4c-b3e8-4f5e-af84-223563b9a186" />
 
 3. SMS / Email Checker
 
 This module analyzes SMS and email messages to identify potentially fraudulent messages.
-<img width="1912" height="832" alt="Screenshot 2026-12-21 175156" src="https://github.com/user-attachments/assets/214ba0f6-65f2-4b5f-bb71-0cc4060ec45c" />
+<img width="1306" height="916" alt="Screenshot 2026-12-27 120834" src="https://github.com/user-attachments/assets/b57f1a37-2016-4617-bec9-1811aec9265f" />
 
 4. Transaction Checker
 
 This module analyzes transaction details to identify potentially suspicious transactions.
-<img width="1902" height="965" alt="Screenshot 2026-12-21 175313" src="https://github.com/user-attachments/assets/9ec484b5-b239-4d14-82fe-e3742cc5358a" />
+<img width="1592" height="922" alt="Screenshot 2026-12-27 121347" src="https://github.com/user-attachments/assets/63ed1efb-bcf7-4e00-8756-e1310fc64290" />
 
 5. Fake Job Checker
 
 This module checks job-related messages for potentially fraudulent content.
-<img width="1902" height="930" alt="Screenshot 2026-12-21 175338" src="https://github.com/user-attachments/assets/49bb7a0c-f192-4a62-9741-c76faad9d052" />
+<img width="1282" height="896" alt="Screenshot 2026-12-27 121014" src="https://github.com/user-attachments/assets/ff32a78a-376d-4851-b8fe-4c595a364841" />
 
 ## How to Run
 
@@ -63,7 +66,7 @@ pip install -r requirements.txt
 Run the application:
 
 ```bash
-python -m streamlit run app_updated.py
+python -m streamlit run app_v5.py
 ```
 
 ## Note
